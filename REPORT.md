@@ -1,83 +1,84 @@
 # Solana Ecosystem Pulse
 
-**Generated:** 2026-12-24T03:53:39Z · **Schema:** `1.0.0` · **Collection time:** 19.2s · **Sources OK:** 38/41
+**Generated:** 2026-12-24T12:53:37Z · **Schema:** `1.0.0` · **Collection time:** 21.1s · **Sources OK:** 38/41
 
 > This file is regenerated end-to-end by `python run.py`. Nothing in it is hand-written; every number below carries its source in [Data sources](#data-sources).
 
-**Network status: WATCH** - minor anomalies detected.
+**Network status: DEGRADED** - serious anomalies detected.
 
 ## At a glance
 
 | Metric | Value | 24h |
 |---|---:|---:|
-| SOL price | $58.97 | +0.85% |
-| Market cap | $35.18B | rank #7 |
-| Total value locked | $4.05B | -0.11% |
-| Stablecoin supply | $12.78B | -0.79% |
-| DEX volume (24h) | $1.33B | -8.17% |
-| Chain fees / REV (24h) | $6.35M | -0.24% |
-| Non-vote TPS (1h avg) | 1,525 | peak 1,949 total |
+| SOL price | $60.57 | +2.38% |
+| Market cap | $36.13B | rank #7 |
+| Total value locked | $4.11B | +1.32% |
+| Stablecoin supply | $12.76B | -0.93% |
+| DEX volume (24h) | $1.24B | -14.10% |
+| Chain fees / REV (24h) | $6.39M | +0.38% |
+| Non-vote TPS (1h avg) | 1,488 | peak 2,151 total |
 | Active validators | 640 | 50 delinquent |
-| Epoch 1123 | 27.64% complete | 312,592 slots left |
+| Epoch 1123 | 62.31% complete | 162,832 slots left |
 
 ## Anomaly detection
 
-Minor anomalies detected. 17 rules evaluated across two engines (threshold + robust z-score over 161 historical runs, sigma = 3.0).
+Serious anomalies detected. 17 rules evaluated across two engines (threshold + robust z-score over 162 historical runs, sigma = 3.0).
 
-Critical 0 · Serious 0 · Warning 1 · Info 0
+Critical 0 · Serious 1 · Warning 1 · Info 0
 
 | Severity | Finding | Detail | Engine |
 |---|---|---|---|
+| [SERIOUS] | Throughput below normal band | Average TPS is 1,488; the healthy floor used here is 1,500. | `threshold` |
 | [WARNING] | Stake concentration is high | Nakamoto coefficient is 18: that many validators together control over a third of active stake. | `threshold` |
 
 ## Network performance
 
-- **Non-vote (user) TPS:** 1,525.5 average over the last 60 minutes; 1,469.7 in the latest sample.
-- **Total TPS:** 1,525.5 average, 1,948.5 peak. Consensus votes account for 0.0% of all transactions.
-- **Slot time:** 216.2 ms average (target 400 ms), worst 1-minute bucket 223.0 ms.
-- **Block height:** 463,256,625 at absolute slot 485,255,408.
-- **Epoch 1123:** slot 119,408 of 432,000 (27.64% complete).
+- **Non-vote (user) TPS:** 1,488.1 average over the last 60 minutes; 1,175.6 in the latest sample.
+- **Total TPS:** 1,488.1 average, 2,151.2 peak. Consensus votes account for 0.0% of all transactions.
+- **Slot time:** 217.5 ms average (target 400 ms), worst 1-minute bucket 223.9 ms.
+- **Block height:** 463,405,915 at absolute slot 485,405,168.
+- **Epoch 1123:** slot 269,168 of 432,000 (62.31% complete).
 - **Client:** agave `4.5.1`, feature set `1114245175`. Inflation 3.499% annualised.
 
 **Public RPC endpoint health this run**
 
 | Endpoint | Healthy | Latency |
 |---|:--:|---:|
-| `api.mainnet-beta.solana.com` | yes | 188 ms |
-| `solana-rpc.publicnode.com` | yes | 123 ms |
-| `api.mainnet.solana.com` | yes | 121 ms |
+| `api.mainnet-beta.solana.com` | yes | 200 ms |
+| `solana-rpc.publicnode.com` | yes | 205 ms |
+| `api.mainnet.solana.com` | yes | 114 ms |
 
 ## Validators & stake
 
-- **640 active** validators, **50 delinquent** (7.25% by count, 0.036% by stake).
-- **Total stake:** 416,202,155 SOL ($24.54B); stake rate 65.05% of total supply.
-- **Concentration:** Nakamoto coefficient **18**; top 10 hold 25.07% and top 33 hold 46.45% of active stake.
-- **Commission:** median 5.0%, mean 14.12%; 203 validators at 0% and 64 at 100%.
+- **640 active** validators, **50 delinquent** (7.25% by count, 0.285% by stake).
+- **Total stake:** 416,202,155 SOL ($25.21B); stake rate 65.05% of total supply.
+- **Concentration:** Nakamoto coefficient **18**; top 10 hold 25.14% and top 33 hold 46.57% of active stake.
+- **Commission:** median 5.0%, mean 14.43%; 202 validators at 0% and 66 at 100%.
 
 ### Top validators by stake
 
 | # | Vote account | Stake (SOL) | Share | Commission |
 |--:|---|--:|--:|--:|
-| 1 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 16,735,594 | 4.022% | 7% |
-| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 16,308,047 | 3.920% | 0% |
-| 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 11,091,278 | 2.666% | 0% |
-| 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 10,473,619 | 2.517% | 10% |
-| 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 9,878,026 | 2.374% | 0% |
-| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 9,256,039 | 2.225% | 7% |
-| 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 8,923,483 | 2.145% | 5% |
-| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 8,127,460 | 1.953% | 7% |
-| 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 6,950,412 | 1.671% | 0% |
-| 10 | `DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m` | 6,576,669 | 1.581% | 5% |
+| 1 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 16,735,594 | 4.033% | 7% |
+| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 16,308,047 | 3.929% | 0% |
+| 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 11,091,278 | 2.672% | 0% |
+| 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 10,473,619 | 2.524% | 10% |
+| 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 9,878,026 | 2.380% | 0% |
+| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 9,256,039 | 2.230% | 7% |
+| 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 8,923,483 | 2.150% | 5% |
+| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 8,127,460 | 1.958% | 7% |
+| 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 6,950,412 | 1.675% | 0% |
+| 10 | `DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m` | 6,576,669 | 1.585% | 5% |
 
 ## Economics
 
-- **SOL:** $58.97 (+0.85% 24h, +6.89% 7d, -16.87% 30d). Market cap $35.18B, 24h volume $2.81B (7.99% of cap). Price source: `coingecko`.
-- **TVL:** $4.05B across 367 protocols - rank #3 of 426 chains, 6.77% of all tracked chain TVL. +4.49% over 7d, -56.3% from its ATH.
-- **Stablecoins:** $12.78B circulating on Solana (-2.81% 7d) - $3.15 of stablecoin per dollar locked in DeFi (stablecoins are not a subset of DeFi TVL, so this ratio can exceed 1).
-- **DEX volume:** $1.33B in 24h, $6.91B over 7d across 160 venues. Volume/TVL turnover 0.328x per day.
-- **REV (chain fees):** $6.35M in 24h, $193.19M over 30d. Retained chain revenue $2.47M (38.9% of fees). Annualised fees are 6.59% of market cap.
+- **SOL:** $60.57 (+2.38% 24h, +6.28% 7d, -14.51% 30d). Market cap $36.13B, 24h volume $2.49B (6.88% of cap). Price source: `coingecko`.
+- **TVL:** $4.11B across 367 protocols - rank #3 of 426 chains, 6.78% of all tracked chain TVL. +5.95% over 7d, -55.7% from its ATH.
+- **Stablecoins:** $12.76B circulating on Solana (-2.95% 7d) - $3.11 of stablecoin per dollar locked in DeFi (stablecoins are not a subset of DeFi TVL, so this ratio can exceed 1).
+- **DEX volume:** $1.24B in 24h, $7.45B over 7d across 160 venues. Volume/TVL turnover 0.303x per day.
+- **REV (chain fees):** $6.39M in 24h, $194.31M over 30d. Retained chain revenue $2.44M (38.2% of fees). Annualised fees are 6.46% of market cap.
 - **Transaction fees:** base fee 5,000 lamports; median priority fee 0.00 micro-lamports/CU across 150 recent slots (0.0% of slots carried one). A modelled 200k-CU transaction costs 0.000005000 SOL (~$0.00).
-- **Supply:** 596,527,666 SOL circulating of 639,797,556 total (93.24%).
+- **Supply:** 596,527,541 SOL circulating of 639,797,432 total (93.24%).
 
 ## Ecosystem
 
@@ -85,32 +86,32 @@ Critical 0 · Serious 0 · Warning 1 · Info 0
 
 | # | Protocol | Category | TVL | 1d | 7d |
 |--:|---|---|--:|--:|--:|
-| 1 | Jupiter Lend | Lending | $895.59M | +0.7% | +1.2% |
-| 2 | Kamino Lend | Lending | $866.82M | -0.1% | +2.8% |
-| 3 | Sanctum Validator LSTs | Liquid Staking | $767.53M | +0.4% | +10.8% |
-| 4 | Raydium AMM | Dexs | $665.29M | -2.5% | +6.7% |
-| 5 | Jito Liquid Staking | Liquid Staking | $577.26M | -0.2% | +6.2% |
-| 6 | Jupiter Perpetual Exchange | Derivatives | $545.80M | +0.8% | +8.6% |
-| 7 | Binance Staked SOL | Liquid Staking | $508.79M | +0.8% | +8.7% |
-| 8 | Sentora Curator | Risk Curators | $357.72M | -0.1% | +0.9% |
-| 9 | CCIP | Bridge | $317.25M | -0.0% | +3.3% |
-| 10 | Jupiter Staked SOL | Liquid Staking | $285.06M | +1.5% | +9.3% |
-| 11 | Huma | RWA | $277.23M | +10.1% | +12.5% |
-| 12 | PumpSwap | Dexs | $209.75M | +1.2% | +20.9% |
+| 1 | Jupiter Lend | Lending | $911.63M | +2.1% | +3.0% |
+| 2 | Kamino Lend | Lending | $873.53M | +0.7% | +3.6% |
+| 3 | Sanctum Validator LSTs | Liquid Staking | $785.51M | +2.5% | +13.4% |
+| 4 | Raydium AMM | Dexs | $678.43M | +2.6% | +8.8% |
+| 5 | Jito Liquid Staking | Liquid Staking | $590.75M | +1.8% | +8.7% |
+| 6 | Jupiter Perpetual Exchange | Derivatives | $554.65M | +1.6% | +10.4% |
+| 7 | Binance Staked SOL | Liquid Staking | $519.59M | +2.3% | +11.1% |
+| 8 | Sentora Curator | Risk Curators | $358.24M | -0.0% | +1.0% |
+| 9 | CCIP | Bridge | $317.57M | +0.1% | +3.4% |
+| 10 | Jupiter Staked SOL | Liquid Staking | $291.57M | +2.6% | +11.8% |
+| 11 | Huma | RWA | $277.68M | +0.1% | +12.7% |
+| 12 | PumpSwap | Dexs | $215.12M | +3.3% | +24.1% |
 
-The top five protocols hold 40.4% of Solana's tracked TVL. Summed across all 367 protocols the total is $9.34B. The per-protocol sum runs higher than the headline chain TVL because DeFiLlama strips double-counted value (liquid-staking tokens redeposited as lending collateral, and similar) from chain totals but reports it in each protocol's own figure. Both numbers are correct; they answer different questions.
+The top five protocols hold 40.5% of Solana's tracked TVL. Summed across all 367 protocols the total is $9.49B. The per-protocol sum runs higher than the headline chain TVL because DeFiLlama strips double-counted value (liquid-staking tokens redeposited as lending collateral, and similar) from chain totals but reports it in each protocol's own figure. Both numbers are correct; they answer different questions.
 
-**TVL by category:** Liquid Staking 34.6% · Lending 20.5% · Dexs 15.6% · Derivatives 6.5% · Risk Curators 5.1% · Bridge 5.1%
+**TVL by category:** Liquid Staking 34.8% · Lending 20.5% · Dexs 15.7% · Derivatives 6.5% · Risk Curators 5.1% · Bridge 5.0%
 
 ### Tokenised assets
 
-$515.90M of tokenised real-world assets and equities are locked on Solana - 5.522% of chain TVL.
+$516.70M of tokenised real-world assets and equities are locked on Solana - 5.446% of chain TVL.
 
-- Huma (RWA): $277.23M
-- Solstice (Basis Trading): $185.07M
-- Ethena USDtb (RWA): $30.25M
-- BitFi Basis (Basis Trading): $10.57M
-- Unitas USDu (Basis Trading): $6.34M
+- Huma (RWA): $277.68M
+- Solstice (Basis Trading): $185.11M
+- Ethena USDtb (RWA): $30.29M
+- BitFi Basis (Basis Trading): $10.82M
+- Unitas USDu (Basis Trading): $6.35M
 
 *Tokenised real-world assets and equities on Solana, summed from DeFiLlama categories Basis Trading, RWA, RWA Lending, Tokenized Equities, Treasury Bonds. This is locked value, not traded volume - keyless per-venue equity volume is not published.*
 
@@ -129,50 +130,50 @@ $515.90M of tokenised real-world assets and equities are locked on Solana - 5.52
 
 ## Trend
 
-### Change over 24h (vs run at 2026-12-23T03:50:05Z)
+### Change over 24h (vs run at 2026-12-23T12:47:46Z)
 
 | Metric | Then | Now | Change |
 |---|--:|--:|--:|
-| Average TPS | 1,705.29 | 1,525.49 | -10.54% |
-| Average non-vote TPS | 1,705.29 | 1,525.49 | -10.54% |
-| Average slot time (ms) | 217.00 | 216.20 | -0.37% |
+| Average TPS | 1,245.77 | 1,488.14 | +19.46% |
+| Average non-vote TPS | 1,245.77 | 1,488.14 | +19.46% |
+| Average slot time (ms) | 216.50 | 217.50 | +0.46% |
 | Active validators | 641.00 | 640.00 | -0.16% |
 | Delinquent validators | 49.00 | 50.00 | +2.04% |
-| Solana TVL | 4,059,956,575.00 | 4,049,954,951.00 | -0.25% |
-| SOL price | 58.46 | 58.97 | +0.87% |
-| Stablecoin supply | 12,877,858,682.00 | 12,777,056,506.00 | -0.78% |
-| 24h DEX volume | 1,256,033,108.38 | 1,329,963,068.71 | +5.89% |
-| 24h chain fees | 6,135,172.65 | 6,353,050.17 | +3.55% |
+| Solana TVL | 4,037,411,545.00 | 4,107,499,971.00 | +1.74% |
+| SOL price | 59.29 | 60.57 | +2.16% |
+| Stablecoin supply | 12,878,164,663.00 | 12,758,793,048.00 | -0.93% |
+| 24h DEX volume | 1,448,221,498.38 | 1,244,080,667.71 | -14.10% |
+| 24h chain fees | 6,385,406.62 | 6,392,357.13 | +0.11% |
 
-### Change over 7d (vs run at 2026-12-17T03:42:23Z)
+### Change over 7d (vs run at 2026-12-17T11:59:18Z)
 
 | Metric | Then | Now | Change |
 |---|--:|--:|--:|
-| Average TPS | 1,601.02 | 1,525.49 | -4.72% |
-| Average non-vote TPS | 1,601.02 | 1,525.49 | -4.72% |
-| Average slot time (ms) | 214.50 | 216.20 | +0.79% |
-| Active validators | 637.00 | 640.00 | +0.47% |
+| Average TPS | 1,587.13 | 1,488.14 | -6.24% |
+| Average non-vote TPS | 1,587.13 | 1,488.14 | -6.24% |
+| Average slot time (ms) | 215.00 | 217.50 | +1.16% |
+| Active validators | 638.00 | 640.00 | +0.31% |
 | Delinquent validators | 45.00 | 50.00 | +11.11% |
-| Solana TVL | 3,843,453,102.00 | 4,049,954,951.00 | +5.37% |
-| SOL price | 55.37 | 58.97 | +6.50% |
-| Stablecoin supply | 13,087,142,193.00 | 12,777,056,506.00 | -2.37% |
-| 24h DEX volume | 1,079,328,804.32 | 1,329,963,068.71 | +23.22% |
-| 24h chain fees | 5,970,961.22 | 6,353,050.17 | +6.40% |
+| Solana TVL | 3,967,651,787.00 | 4,107,499,971.00 | +3.52% |
+| SOL price | 57.03 | 60.57 | +6.21% |
+| Stablecoin supply | 13,087,762,688.00 | 12,758,793,048.00 | -2.51% |
+| 24h DEX volume | 1,135,754,118.76 | 1,244,080,667.71 | +9.54% |
+| 24h chain fees | 6,013,922.05 | 6,392,357.13 | +6.29% |
 
-### Change over 30d (vs run at 2026-11-23T16:40:16Z)
+### Change over 30d (vs run at 2026-11-24T16:36:28Z)
 
 | Metric | Then | Now | Change |
 |---|--:|--:|--:|
-| Average TPS | 2,781.90 | 1,525.49 | -45.16% |
-| Average non-vote TPS | 2,781.90 | 1,525.49 | -45.16% |
-| Average slot time (ms) | 215.10 | 216.20 | +0.51% |
-| Active validators | 659.00 | 640.00 | -2.88% |
-| Delinquent validators | 26.00 | 50.00 | +92.31% |
-| Solana TVL | 4,802,924,182.00 | 4,049,954,951.00 | -15.68% |
-| SOL price | 74.68 | 58.97 | -21.04% |
-| Stablecoin supply | 13,408,007,454.00 | 12,777,056,506.00 | -4.71% |
-| 24h DEX volume | 975,738,121.97 | 1,329,963,068.71 | +36.30% |
-| 24h chain fees | 5,919,028.93 | 6,353,050.17 | +7.33% |
+| Average TPS | 2,985.71 | 1,488.14 | -50.16% |
+| Average non-vote TPS | 2,985.71 | 1,488.14 | -50.16% |
+| Average slot time (ms) | 205.30 | 217.50 | +5.94% |
+| Active validators | 661.00 | 640.00 | -3.18% |
+| Delinquent validators | 25.00 | 50.00 | +100.00% |
+| Solana TVL | 4,565,087,427.00 | 4,107,499,971.00 | -10.02% |
+| SOL price | 68.97 | 60.57 | -12.18% |
+| Stablecoin supply | 13,889,158,688.00 | 12,758,793,048.00 | -8.14% |
+| 24h DEX volume | 1,805,966,413.26 | 1,244,080,667.71 | -31.11% |
+| 24h chain fees | 8,461,387.38 | 6,392,357.13 | -24.45% |
 
 ## Data sources
 
@@ -188,7 +189,7 @@ $515.90M of tokenised real-world assets and equities are locked on Solana - 5.52
 | GitHub API (anza-xyz/agave) | validator client releases | no |
 | GitHub API (solana-improvement-documents) | open SIMD proposals | no |
 
-This run made 41 HTTP calls (38 succeeded, 3 failed) in 19.1s of wall time.
+This run made 41 HTTP calls (38 succeeded, 3 failed) in 21.0s of wall time.
 
 <details><summary>Failed calls this run (the report degrades, it does not break)</summary>
 
